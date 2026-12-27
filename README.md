@@ -15,9 +15,3 @@ I'm a frontend developer building clean, modern, user-friendly web experiences w
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 <img src="koi/koi.gif" width="256" alt="My koi" />
-
-## Contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/samShojaiefar/samShojaiefar/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
-</p>
