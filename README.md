@@ -1,3 +1,5 @@
+<img src="/assets/pixel-room.gif" width="256" alt="Pixel art room" />
+
 # Hi, I'm Sam 👾
 
 I'm a frontend developer building clean, modern, user-friendly web experiences while exploring AI to create smarter solutions.
@@ -19,5 +21,5 @@ I'm a frontend developer building clean, modern, user-friendly web experiences w
 ## Contributions
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/samShojaiefar/samShojaiefar/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samShojaiefar&bg_color=0D1117&color=ff0000&line=ff0000&point=ff0000&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 </p>
